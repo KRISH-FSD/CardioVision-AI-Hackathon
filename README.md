@@ -1,4 +1,4 @@
-# CardioVision 3D
+# CardioVision AI 3D (Hackathon)
 ### Multimodal Cardiovascular Risk Prediction & Interactive 3D Anatomical Twin
 **Track A: Cardiovascular Risk Visualization & Prediction — Multimodal AI Hackathon 2026**
 
